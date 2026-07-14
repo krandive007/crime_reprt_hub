@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crime Report Hub</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+🚔 Crime Report Hub
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Services</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link btn btn-warning text-dark ms-2 px-3" href="/login">
+Login
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link btn btn-light text-primary ms-2 px-3" href="/register">
+Register
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container text-center">
+
+<h1>Secure Online Crime Reporting</h1>
+
+<p class="lead">
+
+Report incidents safely, track your complaint status, and stay updated throughout the investigation process.
+
+</p>
+
+<a href="/register" class="btn btn-warning btn-lg m-2">
+Report Crime
+</a>
+
+<a href="#services" class="btn btn-outline-light btn-lg">
+Learn More
+</a>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" class="container py-5">
+
+<h2 class="text-center mb-5">
+Our Services
+</h2>
+
+<div class="row">
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body text-center">
+
+<h3>📝</h3>
+
+<h5>Report Crime</h5>
+
+<p>Submit crime complaints online.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body text-center">
+
+<h3>📊</h3>
+
+<h5>Track Status</h5>
+
+<p>Monitor complaint progress.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body text-center">
+
+<h3>👮</h3>
+
+<h5>Police Assignment</h5>
+
+<p>Admin assigns investigating officer.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body text-center">
+
+<h3>🔒</h3>
+
+<h5>Secure Records</h5>
+
+<p>Your data remains protected.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- HOW IT WORKS -->
+
+<section class="bg-light py-5">
+
+<div class="container">
+
+<h2 class="text-center mb-5">
+
+How It Works
+
+</h2>
+
+<div class="row text-center">
+
+<div class="col-md">
+
+<h4>1️⃣ Register</h4>
+
+</div>
+
+<div class="col-md">
+
+<h4>2️⃣ Login</h4>
+
+</div>
+
+<div class="col-md">
+
+<h4>3️⃣ Report Crime</h4>
+
+</div>
+
+<div class="col-md">
+
+<h4>4️⃣ Admin Verification</h4>
+
+</div>
+
+<div class="col-md">
+
+<h4>5️⃣ Police Investigation</h4>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EMERGENCY -->
+
+<section class="container py-5">
+
+<h2 class="text-center">
+
+Emergency Contacts
+
+</h2>
+
+<div class="row text-center mt-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<div class="card-body">
+
+<h5>Police</h5>
+
+<h3>100</h3>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<div class="card-body">
+
+<h5>Emergency</h5>
+
+<h3>112</h3>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<div class="card-body">
+
+<h5>Women Helpline</h5>
+
+<h3>1091</h3>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="bg-primary text-white text-center p-3">
+
+© 2026 Crime Report Hub | Diploma Project
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
